@@ -77,9 +77,9 @@ export default function HomePage() {
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-                <div className="absolute bottom-3 left-3 right-3 rounded-xl border border-white/15 bg-black/45 p-3 backdrop-blur-md sm:bottom-4 sm:left-4 sm:right-4 sm:p-4">
-                  <Image src="/images/tylers-detailing-logo.png" alt={`${business.name} logo`} width={92} height={75} className="h-10 w-auto sm:h-14" />
-                  <p className="mt-2 text-xs font-semibold leading-5 text-white sm:mt-3 sm:text-sm">
+                <div className="absolute bottom-3 left-3 right-3 flex items-center gap-3 rounded-xl border border-white/15 bg-black/45 p-3 backdrop-blur-md sm:bottom-4 sm:left-4 sm:right-4 sm:gap-4 sm:p-4">
+                  <Image src="/images/tylers-detailing-logo.png" alt={`${business.name} logo`} width={92} height={75} className="h-10 w-auto shrink-0 sm:h-14" />
+                  <p className="text-xs font-semibold leading-5 text-white sm:text-sm">
                     <span className="sm:hidden">Mobile service by appointment.</span>
                     <span className="hidden sm:inline">Mobile detailing, paint correction, and ceramic coating services by appointment.</span>
                   </p>
@@ -132,7 +132,7 @@ export default function HomePage() {
           <div className="grid gap-4 sm:grid-cols-2">
             {steps.map((step, index) => (
               <div key={step} className="rounded-xl border border-white/10 bg-gradient-to-b from-white/[0.07] to-white/[0.03] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.2)]">
-                <p className="text-sm font-bold text-blue-200">0{index + 1}</p>
+                <p className="text-sm font-bold text-blue-200">Step {index + 1}</p>
                 <h3 className="mt-4 text-xl font-bold leading-snug text-white">{step}</h3>
               </div>
             ))}
