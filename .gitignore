@@ -1,0 +1,10 @@
+.next
+node_modules
+out
+*.log
+*.tsbuildinfo
+.env*
+source-home.html
+mobile-*.png
+
+.vercel
