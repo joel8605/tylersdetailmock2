@@ -1,4 +1,4 @@
-﻿import { CTASection } from "@/components/CTASection";
+import { CTASection } from "@/components/CTASection";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { pageMetadata } from "@/lib/site";
 

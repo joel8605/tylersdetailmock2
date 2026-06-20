@@ -1,9 +1,9 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/ButtonLink";
 import { CTASection } from "@/components/CTASection";
 import { FAQ } from "@/components/FAQ";
-import { business, pageMetadata, servicePages, type ServiceSlug } from "@/lib/site";
+import { article, business, pageMetadata, servicePages, type ServiceSlug } from "@/lib/site";
 
 type PageProps = {
   params: {
@@ -87,7 +87,7 @@ export default function ServicePage({ params }: PageProps) {
         <FAQ items={page.faqs} />
       </section>
 
-      <CTASection title={`Request a ${page.name} quote`} text="Share your vehicle details, condition notes, and appointment preference so Tyler can recommend the right service." />
+      <CTASection title={`Request ${article(page.name)} ${page.name} quote`} text="Share your vehicle details, condition notes, and appointment preference so Tyler can recommend the right service." />
     </>
   );
 }

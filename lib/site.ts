@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 
 export const business = {
   name: "Tyler’s Detailing",
@@ -324,6 +324,13 @@ export const servicePages = {
 } as const;
 
 export type ServiceSlug = keyof typeof servicePages;
+
+// Returns "an" if `word` starts with a vowel sound, else "a". A simple
+// leading-letter heuristic, correct for every current service name.
+// Re-check this if a new service name is ever added.
+export function article(word: string) {
+  return /^[aeiou]/i.test(word) ? "an" : "a";
+}
 
 export function absoluteUrl(path: string) {
   return new URL(path, siteUrl).toString();

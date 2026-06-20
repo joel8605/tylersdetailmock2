@@ -1,4 +1,4 @@
-﻿import { services, type ServiceGroup } from "@/lib/site";
+import { services, type ServiceGroup } from "@/lib/site";
 import { ServiceCard } from "./ServiceCard";
 
 const groups: ServiceGroup[] = ["Interior", "Exterior", "Additional Services"];

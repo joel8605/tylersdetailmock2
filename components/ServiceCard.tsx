@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import type { Service } from "@/lib/site";
 
 export function ServiceCard({ service }: { service: Service }) {

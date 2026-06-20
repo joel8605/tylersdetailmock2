@@ -1,4 +1,4 @@
-﻿import { business } from "@/lib/site";
+import { business } from "@/lib/site";
 import { ButtonLink } from "./ButtonLink";
 
 type CTASectionProps = {

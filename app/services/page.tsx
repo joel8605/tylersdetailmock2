@@ -1,4 +1,4 @@
-﻿import { CTASection } from "@/components/CTASection";
+import { CTASection } from "@/components/CTASection";
 import { PricingSection } from "@/components/PricingSection";
 import { pageMetadata } from "@/lib/site";
 
